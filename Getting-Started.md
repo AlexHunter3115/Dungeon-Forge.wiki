@@ -1,6 +1,6 @@
-## Getting Started
+# Getting Started
 
-# Installation
+## Installation
 
 To use the Dungeon Generator asset pack in your Unity project, follow these steps:
 
@@ -9,7 +9,7 @@ Import the asset pack into your Unity project by selecting Assets > Import Packa
 Select the downloaded asset pack file and click "Import".
 Wait for Unity to import the assets. This may take a few minutes depending on the size of the pack.
 
-# Using the Pack
+## Using the Pack
 
 Once you've imported the asset pack, you can start generating dungeons right away. To get started, follow these steps:
 
