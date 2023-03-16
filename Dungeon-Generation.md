@@ -1,7 +1,7 @@
 Dungeon Generation
 The Dungeon Generator asset pack includes several algorithms for generating procedurally generated dungeons in Unity. Each algorithm has its own strengths and weaknesses, and can be customized using various parameters. Below are brief descriptions of the algorithms included in the pack:
 
-Random Walk
+* Random Walk
 The Random Walk algorithm generates a dungeon by randomly "walking" from room to room, creating doors between adjacent rooms as it goes. This algorithm tends to create sprawling, maze-like dungeons with many dead ends.
 
 * BSP
