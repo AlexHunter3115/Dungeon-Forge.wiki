@@ -1,4 +1,4 @@
-Dungeon Generation
+# Dungeon Generation
 The Dungeon Generator asset pack includes several algorithms for generating procedurally generated dungeons in Unity. Each algorithm has its own strengths and weaknesses, and can be customized using various parameters. Below are brief descriptions of the algorithms included in the pack:
 
 * Random Walk
