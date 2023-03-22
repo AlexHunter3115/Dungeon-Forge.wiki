@@ -19,6 +19,8 @@ Once you've imported the asset pack, you can start generating dungeons right awa
 3. Click the "Generate Dungeon" button to create the dungeon.
 4. Use the provided tools to edit and refine the dungeon layout as needed.
 
+[Imgur](https://i.imgur.com/Q9CVCCc.gifv)
+
 That's it! You're now ready to start using the Dungeon Generator asset pack in your Unity game. For more information on how to use the pack, refer to the other sections of this wiki.
 
 # Available Dungeon Generation Methods
