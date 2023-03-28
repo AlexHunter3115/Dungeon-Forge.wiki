@@ -31,8 +31,7 @@ The Dungeon Generator asset pack includes several algorithms for generating proc
 #### 1. Voronoi
 The Voronoi algorithm generates dungeons by dividing the space into regions based on proximity to a set of points, called seeds. The result is a series of interconnected cells, which can be used to create a dungeon with a natural, irregular appearance. This algorithm is well-suited for creating caves or organic-looking dungeon layouts.
 ### Example Generation:
-![Voronoi -- Room to Room -- Heuristic](https://imgur.com/RRXJicQ.jpg)
-![Voronoi -- Heuristic](https://imgur.com/jsdQAh0.jpg)
+![Voronoi -- Room to Room -- Heuristic](https://imgur.com/RRXJicQ.jpg)    ![Voronoi -- Heuristic](https://imgur.com/jsdQAh0.jpg)
 ![Voronoi -- Euclidean](https://imgur.com/OakvGAG.jpg)
 
 #### 2. L-system
