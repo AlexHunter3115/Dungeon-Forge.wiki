@@ -38,16 +38,13 @@ The Voronoi algorithm generates dungeons by dividing the space into regions base
 ![Voronoi -- Room to Room -- Heuristic](https://imgur.com/RRXJicQ.jpg)    
 ![Voronoi -- Heuristic](https://imgur.com/jsdQAh0.jpg)
 ![Voronoi -- Euclidean](https://imgur.com/OakvGAG.jpg)
-<br>
-<br>
-<br>
-<br>
+<br> <br> <br> <br> <br>
 
 ### 2. L-system
 L-system, or Lindenmayer system, is a string rewriting system that generates complex structures through recursive rules. In the context of dungeon generation, L-systems can be used to create intricate, branching corridors and rooms by applying predefined growth rules. This is ideal for generating dungeons with a more structured, maze-like layout.
 #### Example Generation:
 ![L-System](https://imgur.com/Cn56iu4.jpg)
-
+<br> <br> <br> <br> <br>
 
 
 
@@ -56,7 +53,7 @@ L-system, or Lindenmayer system, is a string rewriting system that generates com
 Perlin Noise is a procedural noise function that can generate coherent, continuous noise patterns. By using thresholds, the algorithm can convert this noise into binary data, creating distinct regions for rooms and corridors. This results in a dungeon with a smooth, organic appearance and is suitable for generating natural-looking cave systems or dungeons with a fluid layout.
 #### Example Generation:
 ![L-System](https://imgur.com/12VgcS1.jpg)
-
+<br> <br> <br> <br> <br>
 
 
 
@@ -65,7 +62,7 @@ Perlin Noise is a procedural noise function that can generate coherent, continuo
 Perlin Worms is an extension of the Perlin Noise algorithm, which uses "worms" that follow a Perlin Noise-generated path to carve out corridors within the dungeon space. This creates a network of winding tunnels and caverns, making it ideal for generating cave-like environments or dungeons with a labyrinthine structure.
 #### Example Generation:
 ![L-System](https://imgur.com/Bp1QkUy.jpg)
-
+<br> <br> <br> <br> <br>
 
 
 
@@ -74,7 +71,7 @@ Perlin Worms is an extension of the Perlin Noise algorithm, which uses "worms" t
 The Diamond-Square algorithm is a terrain generation algorithm that generates height maps through a recursive process. By interpreting height values as walls or floors, this algorithm can be used to create dungeons with a fractal-like appearance. It is particularly useful for generating dungeons with a more chaotic or unpredictable layout.
 #### Example Generation:
 ![L-System](https://imgur.com/4Cg07eD.jpg)
-
+<br> <br> <br> <br> <br>
 
 
 
@@ -84,14 +81,14 @@ Differential Aggregation Algorithms generate dungeons by iteratively adding new 
 #### Example Generation:
 ![L-System](https://imgur.com/AJt9ssh.jpg)
 ![L-System](https://imgur.com/mE3UCad.jpg)
-
+<br> <br> <br> <br> <br>
 
 
 
 
 ### 7. Wave Function Collapse
 The Wave Function Collapse algorithm uses a set of predefined patterns to generate dungeons that obey certain constraints. By defining a set of input patterns, the algorithm can create a dungeon with a specific aesthetic and structural coherence. This algorithm is particularly useful for generating dungeons with a consistent style or theme.
-
+<br> <br> <br> <br> <br>
 
 
 
@@ -101,7 +98,7 @@ The Random Walk algorithm generates dungeons by randomly moving through the grid
 #### Example Generation:
 ![Random Walk -- A* Pathfinding corridors](https://imgur.com/ao52jOp.jpg)
 ![Random Walk -- Bezier corridors](https://imgur.com/46OynCs.jpg)
-
+<br> <br> <br> <br> <br>
 
 
 
@@ -112,7 +109,7 @@ Random Room Generation involves placing a predetermined number of rooms within t
 ![BPS -- Special gen -- A* Pathfinding corridors](https://imgur.com/KvyZxzu.jpg)
 ![Random -- Room to Room](https://imgur.com/4nipb75.jpg)
 ![Random -- Special gen -- Bezier](https://imgur.com/u8AVf4Q.jpg)
-
+<br> <br> <br> <br> <br>
 
 
 
@@ -121,7 +118,7 @@ Random Room Generation involves placing a predetermined number of rooms within t
 Cellular Automata algorithms generate dungeons based on a set of simple rules that determine the state of each cell in a grid. By using these rules to iteratively evolve the grid, the algorithm can create dungeons with a wide variety of structures and appearances. Cellular Automata is well-suited for generating cave-like environments, organic shapes, and more structured dungeon layouts, depending on the chosen rule set.
 #### Example Generation:
 ![Cellular Automata](https://imgur.com/32OUUXz.jpg)
-
+<br> <br> <br> <br> <br>
 
 
 
@@ -131,7 +128,7 @@ Delaunay Triangulation first generates random points around the map and then cre
 #### Example Generation:
 ![Delunay Triangulation](https://imgur.com/h5sf0K4.jpg)
 ![Delunay Triangulation](https://imgur.com/Rc6LPbB.jpg)
-
+<br> <br> <br> <br> <br>
 
 
 
