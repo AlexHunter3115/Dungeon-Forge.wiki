@@ -38,10 +38,10 @@ The Voronoi algorithm generates dungeons by dividing the space into regions base
 ![Voronoi -- Room to Room -- Heuristic](https://imgur.com/RRXJicQ.jpg)    
 ![Voronoi -- Heuristic](https://imgur.com/jsdQAh0.jpg)
 ![Voronoi -- Euclidean](https://imgur.com/OakvGAG.jpg)
-
-
-
-
+<br>
+<br>
+<br>
+<br>
 
 ### 2. L-system
 L-system, or Lindenmayer system, is a string rewriting system that generates complex structures through recursive rules. In the context of dungeon generation, L-systems can be used to create intricate, branching corridors and rooms by applying predefined growth rules. This is ideal for generating dungeons with a more structured, maze-like layout.
