@@ -43,6 +43,8 @@ L-system, or Lindenmayer system, is a string rewriting system that generates com
 
 ### 3. Perlin Noise
 Perlin Noise is a procedural noise function that can generate coherent, continuous noise patterns. By using thresholds, the algorithm can convert this noise into binary data, creating distinct regions for rooms and corridors. This results in a dungeon with a smooth, organic appearance and is suitable for generating natural-looking cave systems or dungeons with a fluid layout.
+#### Example Generation:
+
 
 ### 4. Perlin Worms
 Perlin Worms is an extension of the Perlin Noise algorithm, which uses "worms" that follow a Perlin Noise-generated path to carve out corridors within the dungeon space. This creates a network of winding tunnels and caverns, making it ideal for generating cave-like environments or dungeons with a labyrinthine structure.
