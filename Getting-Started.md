@@ -68,8 +68,8 @@ The Wave Function Collapse algorithm uses a set of predefined patterns to genera
 ### 8. Random Walk
 The Random Walk algorithm generates dungeons by randomly moving through the grid, carving out paths as it goes. This results in a simple, interconnected network of corridors and rooms, which can be used to create basic dungeon layouts. It is ideal for generating smaller, less complex dungeons or for use as a starting point for further refinement.
 #### Example Generation:
-![Random Walk -- A* Pathfinding corridors](https://imgur.com/Cn56iu4.jpg)
-![Random Walk -- Bezier corridors](https://imgur.com/Cn56iu4.jpg)
+![Random Walk -- A* Pathfinding corridors](https://imgur.com/ao52jOp.jpg)
+![Random Walk -- Bezier corridors](https://imgur.com/46OynCs.jpg)
 
 ### 9. Random Room Generation
 Random Room Generation involves placing a predetermined number of rooms within the dungeon space, then connecting them with corridors. This algorithm can be used to create dungeons with a more modular, handcrafted appearance, and is suitable for generating environments with a specific room layout or for incorporating pre-designed room templates.
@@ -81,7 +81,7 @@ Random Room Generation involves placing a predetermined number of rooms within t
 ### 10. Cellular Automata
 Cellular Automata algorithms generate dungeons based on a set of simple rules that determine the state of each cell in a grid. By using these rules to iteratively evolve the grid, the algorithm can create dungeons with a wide variety of structures and appearances. Cellular Automata is well-suited for generating cave-like environments, organic shapes, and more structured dungeon layouts, depending on the chosen rule set.
 #### Example Generation:
-![L-System](https://imgur.com/Cn56iu4.jpg)
+![Cellular Automata](https://imgur.com/32OUUXz.jpg)
 
 ### 11. Delaunay Triangulation
 Delaunay Triangulation first generates random points around the map and then creates a set of non-overlapping triangles by connecting these points. Following triangulation, the algorithm connects the triangle vertices using Bezier curves, resulting in a maze-like dungeon layout. This method is suitable for generating dungeons with interconnected paths and a complex, maze-like structure.
