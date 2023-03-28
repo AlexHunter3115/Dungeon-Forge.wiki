@@ -15,10 +15,11 @@ To use the Dungeon Generator asset pack in your Unity project, follow these step
 
 Once you've imported the asset pack, you can start generating dungeons right away. To get started, follow these steps:
 
-1. Open the "Dungeon Generator" window by selecting Window > Dungeon Generator from the Unity menu.
-2. Configure the generator settings, such as the size of the dungeon, the number of rooms, and the generation algorithm to use.
-3. Click the "Generate Dungeon" button to create the dungeon.
-4. Use the provided tools to edit and refine the dungeon layout as needed.
+1. Start generating your dungeon by navigating to the top toolbar PCG Algorithm -> Main Generator.
+2. Click on the PCG element object created.
+3. In the inspector window select the size of the canvas to generate your dungeon on and the main algorithm that will act as the base generation method.
+4. Click the "Generate Plane" button to Generate the canvas and click on the "Load New Algorithm Component" Button to start the generation process.
+5. Use the provided tools to edit and refine the dungeon layout as needed.
 
 ![Using Dungeon Forge](https://i.imgur.com/Q9CVCCc.gif)
 
