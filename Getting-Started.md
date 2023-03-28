@@ -28,42 +28,61 @@ That's it! You're now ready to start using the Dungeon Generator asset pack in y
 # Available Dungeon Generation Methods
 The Dungeon Generator asset pack includes several algorithms for generating procedurally generated dungeons in Unity. Each algorithm has its own strengths and weaknesses, and can be customized using various parameters. Below are brief descriptions of the algorithms included in the pack:
 
-#### 1. Voronoi
+### 1. Voronoi
 The Voronoi algorithm generates dungeons by dividing the space into regions based on proximity to a set of points, called seeds. The result is a series of interconnected cells, which can be used to create a dungeon with a natural, irregular appearance. This algorithm is well-suited for creating caves or organic-looking dungeon layouts.
-### Example Generation:
+#### Example Generation:
 ![Voronoi -- Room to Room -- Heuristic](https://imgur.com/RRXJicQ.jpg)    
 ![Voronoi -- Heuristic](https://imgur.com/jsdQAh0.jpg)
 ![Voronoi -- Euclidean](https://imgur.com/OakvGAG.jpg)
 
-#### 2. L-system
+### 2. L-system
 L-system, or Lindenmayer system, is a string rewriting system that generates complex structures through recursive rules. In the context of dungeon generation, L-systems can be used to create intricate, branching corridors and rooms by applying predefined growth rules. This is ideal for generating dungeons with a more structured, maze-like layout.
+#### Example Generation:
 
-#### 3. Perlin Noise
+
+
+### 3. Perlin Noise
 Perlin Noise is a procedural noise function that can generate coherent, continuous noise patterns. By using thresholds, the algorithm can convert this noise into binary data, creating distinct regions for rooms and corridors. This results in a dungeon with a smooth, organic appearance and is suitable for generating natural-looking cave systems or dungeons with a fluid layout.
 
-#### 4. Perlin Worms
+### 4. Perlin Worms
 Perlin Worms is an extension of the Perlin Noise algorithm, which uses "worms" that follow a Perlin Noise-generated path to carve out corridors within the dungeon space. This creates a network of winding tunnels and caverns, making it ideal for generating cave-like environments or dungeons with a labyrinthine structure.
+#### Example Generation:
 
-#### 5. Diamond-Square
+
+### 5. Diamond-Square
 The Diamond-Square algorithm is a terrain generation algorithm that generates height maps through a recursive process. By interpreting height values as walls or floors, this algorithm can be used to create dungeons with a fractal-like appearance. It is particularly useful for generating dungeons with a more chaotic or unpredictable layout.
+#### Example Generation:
 
-#### 6. Differential Aggregation Algorithms
+
+### 6. Differential Aggregation Algorithms
 Differential Aggregation Algorithms generate dungeons by iteratively adding new elements to an initial seed structure based on predefined growth rules. The resulting dungeons can range from organic, cave-like environments to more structured, maze-like layouts, depending on the chosen growth rules.
+#### Example Generation:
 
-#### 7. Wave Function Collapse
+
+### 7. Wave Function Collapse
 The Wave Function Collapse algorithm uses a set of predefined patterns to generate dungeons that obey certain constraints. By defining a set of input patterns, the algorithm can create a dungeon with a specific aesthetic and structural coherence. This algorithm is particularly useful for generating dungeons with a consistent style or theme.
+#### Example Generation:
 
-#### 8. Random Walk
+
+### 8. Random Walk
 The Random Walk algorithm generates dungeons by randomly moving through the grid, carving out paths as it goes. This results in a simple, interconnected network of corridors and rooms, which can be used to create basic dungeon layouts. It is ideal for generating smaller, less complex dungeons or for use as a starting point for further refinement.
+#### Example Generation:
 
-#### 9. Random Room Generation
+
+### 9. Random Room Generation
 Random Room Generation involves placing a predetermined number of rooms within the dungeon space, then connecting them with corridors. This algorithm can be used to create dungeons with a more modular, handcrafted appearance, and is suitable for generating environments with a specific room layout or for incorporating pre-designed room templates.
+#### Example Generation:
 
-#### 10. Cellular Automata
+
+### 10. Cellular Automata
 Cellular Automata algorithms generate dungeons based on a set of simple rules that determine the state of each cell in a grid. By using these rules to iteratively evolve the grid, the algorithm can create dungeons with a wide variety of structures and appearances. Cellular Automata is well-suited for generating cave-like environments, organic shapes, and more structured dungeon layouts, depending on the chosen rule set.
+#### Example Generation:
 
-#### 11. Delaunay Triangulation
+
+### 11. Delaunay Triangulation
 Delaunay Triangulation first generates random points around the map and then creates a set of non-overlapping triangles by connecting these points. Following triangulation, the algorithm connects the triangle vertices using Bezier curves, resulting in a maze-like dungeon layout. This method is suitable for generating dungeons with interconnected paths and a complex, maze-like structure.
+#### Example Generation:
+
 
 Each algorithm can be customized using various parameters, such as the size of the dungeon, the number of rooms, and the frequency of dead ends. To generate a dungeon using one of these algorithms, simply select the algorithm in the "Dungeon Generator" window and adjust the parameters as desired.
 
