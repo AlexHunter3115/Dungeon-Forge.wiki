@@ -136,3 +136,15 @@ Delaunay Triangulation first generates random points around the map and then cre
 Each algorithm can be customized using various parameters, such as the size of the dungeon, the number of rooms, and the frequency of dead ends. To generate a dungeon using one of these algorithms, simply select the algorithm in the "Dungeon Generator" window and adjust the parameters as desired.
 
 
+
+
+
+# Generation Methods and how to use them
+
+### Tile Generation
+![Tile generation](https://imgur.com/HTcxE80.gif)
+![Chunk system](https://imgur.com/SOg3t7a.gif)
+
+### Vertice Generation
+![Vertice Generation](https://imgur.com/ffgRguF.gif)
+![Exporting Vertice Generation](https://imgur.com/bxQHKdT.gif)
