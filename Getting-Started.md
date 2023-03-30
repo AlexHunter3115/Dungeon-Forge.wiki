@@ -254,6 +254,13 @@ Each algorithm can be customized using various parameters, such as the size of t
 
 
 # Generation Methods and How To Use Them
+To access the Generation of the 3D dungeon component select Generate_Dungeon in the main algorithm section
+1. Check if you want to use one file name or if you want to use multiple to stack the generations togheter (also check if you want walls to persist)
+2. insert the file name/s in the text inputs, the file names can be found in Resource Folder => Resources_Algorithms => Saved_Gen_Data.
+3. Click the "Load Data" button.
+4. If its necessary to manually manipulate the loaded data use the buttons to navigate the pointer (red gizmos, remember to have your gizmos on) and select the kind of tile you want that specific coordinate to be
+5. Choose between the two Generation.
+
 
 ## Tile Generation
 ![Tile generation](https://media.giphy.com/media/sfdtRsBCjHgY6DTkvM/giphy.gif)
