@@ -4,16 +4,18 @@ In addition to generating dungeons, the Dungeon Generator asset pack also includ
 ## Accessing the Library
 To access the library functions, simply add a reference to the DungeonGenerator class in your script. For example:
 ```
-using DungeonGenerator;
+using DungeonForge.Utils;  // to use the the Util classes import the namespace
 
-public class MyScript : MonoBehaviour {
-    DungeonGenerator dungeonGenerator;
+public class testScirpt : MonoBehaviour
+{
+    private DFTile[,] perlinNoiseGrid = new DFTile[512,512];  // initiate the varaible grid of type DFTile 
 
-    void Start() {
-        dungeonGenerator = GetComponent<DungeonGenerator>();
+    private void Start()
+    {
+        DFGeneralUtil.RestartGrid(perlinNoiseGrid);   // Initilaize all the values
+        DFAlgoBank.PerlinNoise(perlinNoiseGrid, 23, 4, 0.5f, 0.3f, 1002, 3000);  // Use the built in function to set the weights of each tile using the 
+                                                                                    perlin noise algorithm
     }
-
-    // Use the library functions here
 }
 ```
 Once you have a reference to the DungeonGenerator class, you can call any of the functions provided by the library.
