@@ -162,7 +162,7 @@ The Random Walk algorithm generates dungeons by randomly moving through the grid
 
 
 ## 8. Random Room Generation
-To Fill in
+Generate a dungeon where rooms of a choosen size are the primary object to build upon.
 
 
 ## 8.1 Binary partition System
