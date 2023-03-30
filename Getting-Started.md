@@ -253,7 +253,7 @@ Each algorithm can be customized using various parameters, such as the size of t
 
 
 
-# Generation Methods and how to use them
+# Generation Methods and How To Use Them
 
 ## Tile Generation
 ![Tile generation](https://media.giphy.com/media/sfdtRsBCjHgY6DTkvM/giphy.gif)
