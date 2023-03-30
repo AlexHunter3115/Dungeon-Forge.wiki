@@ -147,5 +147,5 @@ Each algorithm can be customized using various parameters, such as the size of t
 
 ### Vertice Generation
 
-![Vertice Generation](https://giphy.com/gifs/lNnBRzpw4PYefJJCmb)
+![Vertice Generation](https://giphy.com/embed/lNnBRzpw4PYefJJCmb.gif)
 ![Exporting Vertice Generation](https://imgur.com/eVIDZpX.gifv)
