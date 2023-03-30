@@ -270,3 +270,8 @@ To access the Generation of the 3D dungeon component select Generate_Dungeon in 
 
 ![Vertice Generation](https://media.giphy.com/media/lNnBRzpw4PYefJJCmb/giphy.gif)
 ![Exporting Vertice Generation](https://media.giphy.com/media/YtPrupx1kyCsLDgVjf/giphy.gif)
+
+
+
+# Wave Function Collapse
+The Wave Function Collapse algorithm uses a set of predefined patterns to generate dungeons that obey certain constraints. By defining a set of input patterns, the algorithm can create a dungeon with a specific aesthetic and structural coherence. This algorithm is particularly useful for generating dungeons with a consistent style or theme.
