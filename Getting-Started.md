@@ -34,8 +34,28 @@ The Dungeon Generator asset pack includes several algorithms for generating proc
 
 ### 1. Voronoi
 The Voronoi algorithm generates dungeons by dividing the space into regions based on proximity to a set of points, called seeds. The result is a series of interconnected cells, which can be used to create a dungeon with a natural, irregular appearance. This algorithm is well-suited for creating caves or organic-looking dungeon layouts.
+#### Method: 
+##### Room to Room:
+1. Tick the first check box.
+2. Select the number of rooms.
+3. Choose the distance calculation method.
+4. Generate the corridor connection.
+5. Save the file, it will be found in the Resource Folder => Resources_Algorithms => Saved_Gen_Data.
+
 #### Example Generation:
 ![Voronoi -- Room to Room -- Heuristic](https://imgur.com/RRXJicQ.jpg)    
+
+
+##### Normal Voronoi
+1. Deselect the first check box.
+2. Select the number of rooms.
+3. Choose the distance calculation method.
+4. Detect all the rooms and if necessary delete small rooms
+5. Add Reference room if necessary.
+6. Generate the corridor connection.
+7. Save the file, it will be found in the Resource Folder => Resources_Algorithms => Saved_Gen_Data.
+
+#### Example Generation:
 ![Voronoi -- Heuristic](https://imgur.com/jsdQAh0.jpg)
 ![Voronoi -- Euclidean](https://imgur.com/OakvGAG.jpg)
 <br> <br> <br> <br> <br>
@@ -43,6 +63,14 @@ The Voronoi algorithm generates dungeons by dividing the space into regions base
 ### 2. L-system
 L-system, or Lindenmayer system, is a string rewriting system that generates complex structures through recursive rules. In the context of dungeon generation, L-systems can be used to create intricate, branching corridors and rooms by applying predefined growth rules. This is ideal for generating dungeons with a more structured, maze-like layout.
 #### Method:
+1. Create a L-System rule set via the top toolbar PCG Algorithm -> Spawn L-System Toolbar.
+2. Find the new rule set in Resources => Resources_Algorithms => L_system.
+3. Populate the Lists by looking at the legend on the top.
+4. To add room create a macro.
+5. Open the L-System Algoritm component by selecting it in the main Algorithm section and pressing the "Load Algortihms Component" button.
+6. Load the L-System rule set by inserting the file name in the correct section and press the "Load Rule Set" button at the bottom.
+7. Give a starting sentence and the amount of iterations to go through.
+8. Save the file, it will be found in the Resource Folder => Resources_Algorithms => Saved_Gen_Data.
 
 #### Example Generation:
 ![L-System](https://imgur.com/Cn56iu4.jpg)
@@ -146,7 +174,9 @@ The Random Walk algorithm generates dungeons by randomly moving through the grid
 
 
 #### Method:
-##### Binary partition System
+### 9.1 Binary partition System
+
+#### Method:
 1. Choose the minimum size each quadrant will be.
 2. Choose the minimum amount of rooms to generate
 3. toggle special algo to make the room layout be randomly generated
@@ -156,24 +186,38 @@ The Random Walk algorithm generates dungeons by randomly moving through the grid
 7. Create the corridors if possible.
 8. Save the file, it will be found in the Resource Folder => Resources_Algorithms => Saved_Gen_Data.
 
-##### Random Room Placement
-
-
-
-2. Select the number of neighbours needed for the cellular automata algorithms and choose the iteration type, if necessary.
-3. Detect all the rooms and if necessary delete small rooms
-4. Add Reference room if necessary.
-5. Create the corridors if possible.
-6. Save the file, it will be found in the Resource Folder => Resources_Algorithms => Saved_Gen_Data.
-
-
-
-##### Room to Room
-
 #### Example Generation:
 ![BPS -- Special gen -- A* Pathfinding corridors](https://imgur.com/KvyZxzu.jpg)
-![Random -- Room to Room](https://imgur.com/4nipb75.jpg)
+
+
+<br> <br>
+### 9.2 Random Room Placement
+
+#### Method:
+1. Choose the minimum and maximum size of the rooms,
+2. Choose the amount of rooms to spawn.
+3. Select the number of neighbours needed for the cellular automata algorithms and choose the iteration type, if necessary.
+4. Detect all the rooms and if necessary delete small rooms
+5. Add Reference room if necessary.
+6. Create the corridors if possible.
+7. Save the file, it will be found in the Resource Folder => Resources_Algorithms => Saved_Gen_Data.
+
+#### Example Generation:
 ![Random -- Special gen -- Bezier](https://imgur.com/u8AVf4Q.jpg)
+
+
+
+<br> <br>
+### 9.3 Room to Room
+
+#### Method:
+1. Choose the minimum and maximum size of the rooms,
+2. Choose the amount of rooms to spawn.
+3. Save the file, it will be found in the Resource Folder => Resources_Algorithms => Saved_Gen_Data.
+
+#### Example Generation:
+![Random -- Room to Room](https://imgur.com/4nipb75.jpg)
+
 <br> <br> <br> <br> <br>
 
 
