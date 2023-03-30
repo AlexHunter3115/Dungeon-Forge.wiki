@@ -273,7 +273,7 @@ To access the Generation of the 3D dungeon component select Generate_Dungeon in 
 ![Vertice Generation](https://media.giphy.com/media/lNnBRzpw4PYefJJCmb/giphy.gif)
 ### How to export the mesh to blender
 ![Exporting Vertice Generation](https://media.giphy.com/media/YtPrupx1kyCsLDgVjf/giphy.gif)
-#### REMEMBER TO USE BINARY OR ELSE IT WONT WORK
+REMEMBER TO USE BINARY OR ELSE IT WONT WORK
 
 
 
@@ -287,7 +287,7 @@ The Wave Function Collapse algorithm uses a set of predefined patterns to genera
 4. Decide the way to populate the Ruleset
 To pupolate the rule set for this algorithm there are 2 ways
 
-## Using the Graphing System
+## Using the Image System
 4.1. Drag the texture in the texture2D section. The max pixel size available is 64 by 64, remember ot set filter mode to point (no filter) and to allow read and write.
 4.2. Press the "Transalte Texture" button and the "Col To Int List" will be populated with all the colours of the pixels availaabe
 4.3. In the "Col To Int List" set which pixel corresponds to which element in the "Tile Set" list.
@@ -296,16 +296,16 @@ To pupolate the rule set for this algorithm there are 2 ways
 
 <br>
 <br>
-## Using the image system
+## Using the Graphing System
 4.1. Deselect the "use texture" Check box
 4.2. Open the Graphing system window from the top toolbar PCG Algorithm -> WFC RuleBuilder.
 4.3. On the toolbar of the graphing window insert the name of the folder containing the tiles nad press "Refresh Rules"
 4.4. Use the A S D key to spawn on of the Nodes depending on the necessity.
-<br>
+<br>  
 * 	Main Rule node: This node has four inputs (left, right, up, and down) and represents a specific tile. Users can connect other nodes to these inputs to define the tile's connectivity rules.
 * 	Sub Rule node: This node represents a side tile and connects to one of the inputs of the Main Tile node, specifying the allowed connection for that side of the main tile.
 * 	Quick Rule node: This node has checkboxes for left, right, up, and down, rather than inputs, and is used for tiles that can connect to any other tile. Users can simply check the relevant boxes to define the connectivity rules for this tile, making it a more efficient option when dealing with tiles that have no restrictions on their connections.
-<br>
+<br>  
 
 4.5. Save the ruleSet by giving it a name. The rule set can be found in Resource Folder => Resources_Algorithms => WFC_Rule_Sets.
 4.6. Input the name of the Rule Set File Name in the text box and click the "Load Rule Set" button to load the rule set
