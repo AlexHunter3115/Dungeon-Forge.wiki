@@ -4,7 +4,7 @@
 
 To use the Dungeon Generator asset pack in your Unity project, follow these steps:
 
-1. Download the latest release from the [GitHub repository](https://github.com/AlessandroBufalino3115/Dungeon-Forge).
+1. Copy the Link of the latest Push from the [GitHub repository](https://github.com/AlessandroBufalino3115/Dungeon-Forge).
 2. Import the asset pack into your Unity project by selecting Assets > Import Package > Custom Package from the Unity menu.
 3. Select the downloaded asset pack file and click "Import".
 4. Wait for Unity to import the assets. This may take a few minutes depending on the size of the pack.
