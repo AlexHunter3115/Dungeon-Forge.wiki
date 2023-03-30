@@ -35,7 +35,7 @@ The Dungeon Generator asset pack includes several algorithms for generating proc
 ## 1. Voronoi
 The Voronoi algorithm generates dungeons by dividing the space into regions based on proximity to a set of points, called seeds. The result is a series of interconnected cells, which can be used to create a dungeon with a natural, irregular appearance. This algorithm is well-suited for creating caves or organic-looking dungeon layouts.
 ### Method: 
-#### Room to Room:
+#### Room to Room
 1. Tick the first check box.
 2. Select the number of rooms.
 3. Choose the distance calculation method.
@@ -263,15 +263,15 @@ To access the Generation of the 3D dungeon component select Generate_Dungeon in 
 
 
 ## Tile Generation
-### How to generate the Dungeon using a tile Set,
+### How to generate the Dungeon using a tile Set
 ![Tile generation](https://media.giphy.com/media/sfdtRsBCjHgY6DTkvM/giphy.gif)
-### How to use the Chunk system,
+### How to use the Chunk system
 ![Chunk system](https://imgur.com/SOg3t7a.gif)
 
 ## Vertice Generation
-### How to generate the Dungeon Mesh,
+### How to generate the Dungeon Mesh
 ![Vertice Generation](https://media.giphy.com/media/lNnBRzpw4PYefJJCmb/giphy.gif)
-### How to export the mesh to blender,
+### How to export the mesh to blender
 ![Exporting Vertice Generation](https://media.giphy.com/media/YtPrupx1kyCsLDgVjf/giphy.gif)
 
 
