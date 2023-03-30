@@ -311,5 +311,4 @@ To pupolate the rule set for this algorithm there are 2 ways
 
 <br>
 <br>
-5. Decide if to have tiles in the outer boundary and which tile index is on the outer boundary.    
-6. Click the "Run WFC algo" button.    
+5. Decide if to have tiles in the outer boundary and which tile index is on the outer boundary and Click the "Run WFC algo" button.
