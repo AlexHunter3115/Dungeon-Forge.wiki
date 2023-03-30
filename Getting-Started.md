@@ -146,5 +146,9 @@ Each algorithm can be customized using various parameters, such as the size of t
 ![Chunk system](https://imgur.com/SOg3t7a.gif)
 
 ### Vertice Generation
-![Vertice Generation](https://imgur.com/ffgRguF.mp4)
+<video width="640" height="480" controls>
+  <source src="https://imgur.com/ffgRguF.mp4" type="video/mp4">
+Your browser does not support the video tag.
+</video>
+
 ![Exporting Vertice Generation](https://imgur.com/eVIDZpX.gifv)
