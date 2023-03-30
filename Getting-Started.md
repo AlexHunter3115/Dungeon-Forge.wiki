@@ -142,10 +142,10 @@ Each algorithm can be customized using various parameters, such as the size of t
 # Generation Methods and how to use them
 
 ### Tile Generation
-![Tile generation](https://imgur.com/HTcxE80.mp4)
+![Tile generation](https://media.giphy.com/media/sfdtRsBCjHgY6DTkvM/giphy.gif)
 ![Chunk system](https://imgur.com/SOg3t7a.gif)
 
 ### Vertice Generation
 
 ![Vertice Generation](https://media.giphy.com/media/lNnBRzpw4PYefJJCmb/giphy.gif)
-![Exporting Vertice Generation](https://imgur.com/eVIDZpX.gifv)
+![Exporting Vertice Generation](https://media.giphy.com/media/YtPrupx1kyCsLDgVjf/giphy.gif)
