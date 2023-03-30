@@ -283,7 +283,7 @@ The Wave Function Collapse algorithm uses a set of predefined patterns to genera
 1. Create a folder in the Resource folder that contains all the tiles necessary for the generation ONLY
 2. Open the WFC Algoritm component by selecting it in the main Algorithm section and pressing the "Load Algortihms Component" button.
 3. Insert the file of the folder containing the tiles in the "TileSet Objects File Name" section and press the "Load TileSet" button.
-<br>
+<br><br>
 4. Decide the way to populate the Ruleset
 To pupolate the rule set for this algorithm there are 2 ways
 
@@ -292,7 +292,9 @@ To pupolate the rule set for this algorithm there are 2 ways
 4.2. Press the "Transalte Texture" button and the "Col To Int List" will be populated with all the colours of the pixels availaabe
 4.3. In the "Col To Int List" set which pixel corresponds to which element in the "Tile Set" list.
 4.4. Click the "Run Texture Algo" button to populate the rule set.
+![Tile generation](https://media.giphy.com/media/DZSKmCk9XNK5q1QtRh/giphy.gif)
 
+<br>
 <br>
 ## Using the image system
 4.1. Deselect the "use texture" Check box
@@ -307,7 +309,9 @@ To pupolate the rule set for this algorithm there are 2 ways
 
 4.5. Save the ruleSet by giving it a name. The rule set can be found in Resource Folder => Resources_Algorithms => WFC_Rule_Sets.
 4.6. Input the name of the Rule Set File Name in the text box and click the "Load Rule Set" button to load the rule set
-<br>
+![Tile generation](https://media.giphy.com/media/dFIl2eQf2LVW2yZIcz/giphy.gif)
 
+<br>
+<br>
 5. Decide if to have tiles in the outer boundary and which tile index is on the outer boundary.
 6. Click the "Run WFC algo" button
