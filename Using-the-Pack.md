@@ -272,7 +272,7 @@ To access the Generation of the 3D dungeon component select Generate_Dungeon in 
 ### How to generate the Dungeon Mesh
 ![Vertice Generation](https://media.giphy.com/media/lNnBRzpw4PYefJJCmb/giphy.gif)
 ### How to export the mesh to blender
-![Exporting Vertice Generation](https://media.giphy.com/media/YtPrupx1kyCsLDgVjf/giphy.gif)
+![Exporting Vertice Generation](https://media.giphy.com/media/YtPrupx1kyCsLDgVjf/giphy.gif)  
 REMEMBER TO USE BINARY OR ELSE IT WONT WORK
 
 
@@ -288,12 +288,20 @@ The Wave Function Collapse algorithm uses a set of predefined patterns to genera
 To pupolate the rule set for this algorithm there are 2 ways
 
 ## Using the Image System
-
+4.1.  Drag the texture in the texture2D section. The max pixel size available is 64 by 64, remember ot set filter mode to point (no filter) and to allow read and write.
+4.2. Press the "Transalte Texture" button and the "Col To Int List" will be populated with all the colours of the pixels available.
+4.3. In the "Col To Int List" set which pixel corresponds to which element in the "Tile Set" list.
+4.4. Click the "Run Texture Algo" button to populate the rule set.
 ![Tile generation](https://media.giphy.com/media/DZSKmCk9XNK5q1QtRh/giphy.gif)
 
 <br>
 <br>  
-## Using the Graphing System 
+
+## Using the Graphing System  
+4.1. Deselect the "use texture" Check box.
+4.2. Open the Graphing system window from the top toolbar PCG Algorithm -> WFC RuleBuilder. 
+4.3. On the toolbar of the graphing window insert the name of the folder containing the tiles nad press "Refresh Rules"
+4.4. Use the A S D key to spawn on of the Nodes depending on the necessity.
 
 ![Tile generation](https://media.giphy.com/media/dFIl2eQf2LVW2yZIcz/giphy.gif)
 
