@@ -4,5 +4,4 @@ If you have any questions, feedback, or concerns about our custom editor, please
 
 Useful Links:
 - [Link to GitHub repository](https://github.com/AlessandroBufalino3115/Dungeon-Forge.git)
-- [Link to project website](https://yourprojectwebsite.com/)
-- [Link to Unity Asset Store page](https://assetstore.unity.com/packages/tools/utilities/custom-editor-for-unity-123456)
+- [Link to my Website](https://alessandrobufalino3115.github.io/)
