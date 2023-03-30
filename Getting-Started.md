@@ -151,4 +151,5 @@ Each algorithm can be customized using various parameters, such as the size of t
 Your browser does not support the video tag.
 </video>
 
+![Vertice Generation](https://giphy.com/gifs/lNnBRzpw4PYefJJCmb.gif)
 ![Exporting Vertice Generation](https://imgur.com/eVIDZpX.gifv)
