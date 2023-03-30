@@ -142,16 +142,7 @@ Differential Aggregation Algorithms generate dungeons by iteratively adding new 
 
 
 
-
-## 7. Wave Function Collapse
-The Wave Function Collapse algorithm uses a set of predefined patterns to generate dungeons that obey certain constraints. By defining a set of input patterns, the algorithm can create a dungeon with a specific aesthetic and structural coherence. This algorithm is particularly useful for generating dungeons with a consistent style or theme.
-### Method:
-<br> <br> <br> <br> <br>
-
-
-
-
-## 8. Random Walk
+## 7. Random Walk
 The Random Walk algorithm generates dungeons by randomly moving through the grid, carving out paths as it goes. This results in a simple, interconnected network of corridors and rooms, which can be used to create basic dungeon layouts. It is ideal for generating smaller, less complex dungeons or for use as a starting point for further refinement.
 ### Method:
 1. Choose the number of random walkers and where to spawn them.
@@ -170,11 +161,11 @@ The Random Walk algorithm generates dungeons by randomly moving through the grid
 
 
 
-## 9. Random Room Generation
+## 8. Random Room Generation
 To Fill in
 
 
-## 9.1 Binary partition System
+## 8.1 Binary partition System
 
 ### Method:
 1. Choose the minimum size each quadrant will be.
@@ -191,7 +182,7 @@ To Fill in
 
 
 <br> <br>
-## 9.2 Random Room Placement
+## 8.2 Random Room Placement
 
 ### Method:
 1. Choose the minimum and maximum size of the rooms,
@@ -208,7 +199,7 @@ To Fill in
 
 
 <br> <br>
-## 9.3 Room to Room
+## 8.3 Room to Room
 
 ### Method:
 1. Choose the minimum and maximum size of the rooms,
@@ -223,7 +214,7 @@ To Fill in
 
 
 
-## 10. Cellular Automata
+## 9. Cellular Automata
 Cellular Automata algorithms generate dungeons based on a set of simple rules that determine the state of each cell in a grid. By using these rules to iteratively evolve the grid, the algorithm can create dungeons with a wide variety of structures and appearances. Cellular Automata is well-suited for generating cave-like environments, organic shapes, and more structured dungeon layouts, depending on the chosen rule set.
 ### Method:
 
@@ -241,7 +232,7 @@ Cellular Automata algorithms generate dungeons based on a set of simple rules th
 
 
 
-## 11. Delaunay Triangulation
+## 10. Delaunay Triangulation
 Delaunay Triangulation first generates random points around the map and then creates a set of non-overlapping triangles by connecting these points. Following triangulation, the algorithm connects the triangle vertices using Bezier curves, resulting in a maze-like dungeon layout. This method is suitable for generating dungeons with interconnected paths and a complex, maze-like structure.
 ### Method:
 1. Pick what shape the middle room will be and the size.
