@@ -29,12 +29,12 @@ Below are some examples of the functions provided by the Dungeon Generator libra
 
 
 #### Perlin Noise
-##### Brief description: Generate a Perlin noise map with values ranging from 0 to 1.
+**Brief description:** Generate a Perlin noise map with values ranging from 0 to 1.
 
-##### Function signature:
+**Function signature:**
 ```public static void PerlinNoise(DFTile[,] gridArr, float scale, int octaves, float persistance, float lacu, int offsetX, int offsetY, float threashold = 0)```
 
-##### Input parameters:
+**Input parameters:**
 * gridArr: The 2D array of DFTile objects.
 * scale: The scale of the Perlin noise.
 * octaves: The number of octaves to use in the noise generation.
@@ -49,12 +49,12 @@ Below are some examples of the functions provided by the Dungeon Generator libra
 
 
 #### Perlin Noise Smooth Step
-##### Brief description: Apply a smooth step function to the weightings of the Perlin noise.
+**Brief description:** Apply a smooth step function to the weightings of the Perlin noise.
 
-##### Function signature:
+**Function signature:**
 ```public static void PerlinNoiseSmoothStep(DFTile[,] gridArr, float scale, int octaves, float persistance, float lacu, int offsetX, int offsetY)```
 
-##### Input parameters:
+**Input parameters:**
 * gridArr: The 2D array of DFTile objects.
 * scale: The scale of the Perlin noise.
 * octaves: The number of octaves to use in the noise generation.
@@ -67,12 +67,12 @@ Below are some examples of the functions provided by the Dungeon Generator libra
 
 
 #### Perlin Noise Easing Out
-##### Brief description: Apply easing out functions to the weightings of the Perlin noise, resulting in lots of highs and a quick fall.
+**Brief description:** Apply easing out functions to the weightings of the Perlin noise, resulting in lots of highs and a quick fall.
 
-##### Function signature:
+**Function signature:**
 ```public static void PerlinNoiseEasingOut(DFTile[,] gridArr, float scale, int octaves, float persistance, float lacu, int offsetX, int offsetY, int formulaType)```
 
-##### Input parameters:
+**Input parameters:**
 * gridArr: The 2D array of DFTile objects.
 * scale: The scale of the Perlin noise.
 * octaves: The number of octaves to use in the noise generation.
@@ -88,12 +88,12 @@ Below are some examples of the functions provided by the Dungeon Generator libra
 
 
 #### Perlin Noise Smooth Start
-##### Brief description: Apply a smooth start function to the weightings of the Perlin noise, resulting in flat-ish lands with occasional high peaks.
+**Brief description:** Apply a smooth start function to the weightings of the Perlin noise, resulting in flat-ish lands with occasional high peaks.
 
-##### Function signature:
+**Function signature:**
 ```public static void PerlinNoiseSmoothStart(DFTile[,] gridArr, float scale, int octaves, float persistance, float lacu, int offsetX, int offsetY)```
 
-##### Input parameters:
+**Input parameters:**
 * gridArr: The 2D array of DFTile objects.
 * scale: The scale of the Perlin noise.
 * octaves: The number of octaves to use in the noise generation.
@@ -107,12 +107,12 @@ Below are some examples of the functions provided by the Dungeon Generator libra
 
 
 #### Perlin Noise Absolute Value
-##### Brief description: Apply an absolute value function to the weightings of the Perlin noise, which is good for creating channels.
+**Brief description:** Apply an absolute value function to the weightings of the Perlin noise, which is good for creating channels.
 
-##### Function signature:
+**Function signature:**
 ```public static void PerlinNoiseAbsoluteValue(DFTile[,] gridArr, float scale, int octaves, float persistance, float lacu, int offsetX, int offsetY, float absoluteValue)```
 
-##### Input parameters:
+**Input parameters:**
 * gridArr: The 2D array of DFTile objects.
 * scale: The scale of the Perlin noise.
 * octaves: The number of octaves to use in the noise generation.
