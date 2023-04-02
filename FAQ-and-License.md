@@ -9,7 +9,7 @@ Q: Can I redistribute the asset pack?
 A: Yes, you can redistribute the asset pack as long as you comply with the terms of the MIT License (see License section below).
 
 Q: Can I get support for the asset pack?
-A: Yes, you can get support by contacting us at [support@yourcompany.com](mailto:support@yourcompany.com) or by opening an issue on our GitHub repository.
+A: Yes, you can get support by contacting us at [~~~~~~~~~~~~~](mailto:support@yourcompany.com) or by opening an issue on our GitHub repository.
 
 
 ## License
