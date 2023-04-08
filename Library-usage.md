@@ -23,7 +23,7 @@ Once you have a reference to the DFAlgoBank class, you can call any of the funct
 ## Library Functions
 Below are some examples of the functions provided by the Dungeon Generator library:
 
-<br\>
+<br>
 
 ### Perlin Noise Section
 
