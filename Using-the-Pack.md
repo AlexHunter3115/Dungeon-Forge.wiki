@@ -261,13 +261,22 @@ To access the Generation of the 3D dungeon component select Generate_Dungeon in 
 4. If its necessary to manually manipulate the loaded data use the buttons to navigate the pointer (red gizmos, remember to have your gizmos on) and select the kind of tile you want that specific coordinate to be
 5. Choose between the two Generation.
 
-
+<br>
 ## Tile Generation
 ### How to generate the Dungeon using a tile Set
 ![Tile generation](https://media.giphy.com/media/sfdtRsBCjHgY6DTkvM/giphy.gif)
+1. Create a new TileSet rule from the top toolbar  PCG Algorithm -> Spawn TileSet Rule.
+2. Find the TileSet rule in the designated folder   Resource Folder => Resources_Algorithms => Tile_Sets_Ruleset.
+3. Populate the created rule by giving the prefab to spawn and the occurance value (ratio of which it will spawn in repsect to other tiles in the list).
+4. Load the tileset from the loading section in the PCG Element object.
+
+
 ### How to use the Chunk system
 ![Chunk system](https://imgur.com/SOg3t7a.gif)
 
+Insert any entity that should be activating the chunk system in the Player List on the PCG Element object.
+
+<br>
 ## Vertice Generation
 ### How to generate the Dungeon Mesh
 ![Vertice Generation](https://media.giphy.com/media/lNnBRzpw4PYefJJCmb/giphy.gif)
