@@ -10,16 +10,14 @@ Can be ignored.
 
 
 
-<br>
-<br>
-
 ## Error Messages
 
 ### Invalid Tile Rules Given
-The tile objects to be used in the tile generation were not given, each of the arrays (Ceiling, Floor and Walls) need to be populated
+The tile objects to be used in the tile generation were not given, each of the arrays (Ceiling, Floor and Walls) need to be populated.
 
-For guidance on how to populate it navigate to   Library Usage => Generation Methods and how to use the them => Tile Generation
+For guidance on how to populate it navigate to   Library Usage => Generation Methods and how to use the them => Tile Generation.
 
+<br>
 
 
 ## The Dungeon Does Not Generate
