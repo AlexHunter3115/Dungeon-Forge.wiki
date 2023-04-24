@@ -11,7 +11,6 @@ Can be ignored.
 
 
 ## Error Messages
-
 ### Invalid Tile Rules Given
 The tile objects to be used in the tile generation were not given, each of the arrays (Ceiling, Floor and Walls) need to be populated.
 
@@ -23,8 +22,9 @@ For guidance on how to populate it navigate to   Library Usage => Generation Met
 
 ### Drop doesn't open any more
 Unity's inspector only refreshes when the object is selected, if the drop-down menu does not open it means the object is not selected. Even if the object is locked using the lock feature in the inspector this issue will arise, the user should select the actual object in the scene for the drop-down to work.
-<br>
 
+
+<br>
 
 
 ## Performance Issues
