@@ -19,21 +19,12 @@ For guidance on how to populate it navigate to   Library Usage => Generation Met
 
 <br>
 
+## Unintended behaviours
 
-## The Dungeon Does Not Generate
-If the dungeon does not generate, there are several possible causes:
+### Drop doesn't open any more
+Unity's inspector only refreshes when the object is selected, if the drop-down menu does not open it means the object is not selected. Even if the object is locked using the lock feature in the inspector this issue will arise, the user should select the actual object in the scene for the drop-down to work.
+<br>
 
-* Incorrect parameters
-* Insufficient Space
-* Algorithm Error
-
-
-## The Dungeon Contains Errors or Artifacts
-If the generated dungeon contains errors or artifacts, such as overlapping rooms or corridors, there are several possible causes:
-
-* Incorrect parameters
-* Insufficient Space
-* Algorithm Error
 
 
 ## Performance Issues
