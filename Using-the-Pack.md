@@ -255,20 +255,49 @@ Each algorithm can be customized using various parameters, such as the size of t
 
 # Generation Methods and How To Use Them
 To access the Generation of the 3D dungeon component select Generate_Dungeon in the main algorithm section
-1. Check if you want to use one file name or if you want to use multiple to stack the generations togheter (also check if you want walls to persist)
-2. insert the file name/s in the text inputs, the file names can be found in Resource Folder => Resources_Algorithms => Saved_Gen_Data.
+1. Check if you want to use one file name or if you want to use multiple to stack the generations together (also check if you want walls to persist)
+2. Insert the file name/s in the text inputs, the file names can be found in Resource Folder => Resources_Algorithms => Saved_Gen_Data.
 3. Click the "Load Data" button.
-4. If its necessary to manually manipulate the loaded data use the buttons to navigate the pointer (red gizmos, remember to have your gizmos on) and select the kind of tile you want that specific coordinate to be
+4. If it's necessary to manually manipulate the loaded data use the buttons to navigate the pointer (red gizmos, remember to have your gizmos on) and select the kind of tile you want that specific coordinate to be
 5. Choose between the two Generation.
 
-<br>
+
+
+
+
+  
 ## Tile Generation
 ### How to generate the Dungeon using a tile Set
 ![Tile generation](https://media.giphy.com/media/sfdtRsBCjHgY6DTkvM/giphy.gif)
 1. Create a new TileSet rule from the top toolbar  PCG Algorithm -> Spawn TileSet Rule.
 2. Find the TileSet rule in the designated folder   Resource Folder => Resources_Algorithms => Tile_Sets_Ruleset.
-3. Populate the created rule by giving the prefab to spawn and the occurance value (ratio of which it will spawn in repsect to other tiles in the list).
+3. Populate the created rule by giving the prefab to spawn and the occurrence value (ratio of which it will spawn in respect to other tiles in the list).
 4. Load the tileset from the loading section in the PCG Element object.
+
+### Type of Tile Dungeon Generation Methods
+
+There are two types of dungeon generation methods available in this system: Block Generation and Wall Directional Generation. Here's a brief explanation of each method:
+
+#### 1. Block Generation
+
+Block Generation is a method that uses cubes as the assets for constructing the dungeon walls, ceilings, and floors. This method is ideal when you prefer a more grid-based or blocky appearance for your dungeon. The dungeon layout will be generated using the provided 2D procedural texture, and the cubes will be placed accordingly to form the final 3D structure.  
+
+![block type gen](https://imgur.com/oO2cz6v.jpg)
+
+#### 2. Wall Directional Generation
+
+Wall Directional Generation is a method that creates the dungeon layout by analyzing adjacent tile type and using a single wall type asset to build the dungeon. This method adjusts the orientation of the wall asset based on the tile coordinates next to the wall tile. For example, if there is a wall tile with void tiles on its left and right, the code will generate the wall assets in those directions. This method allows for more flexibility in terms of the dungeon's appearance and structure.
+
+![dir type gen](https://imgur.com/th3kByv.jpg)
+
+Choose the generation method that best suits your needs and the desired visual style for your dungeon.
+
+
+
+
+
+    
+
 
 
 ### How to use the Chunk system
@@ -276,7 +305,7 @@ To access the Generation of the 3D dungeon component select Generate_Dungeon in 
 
 Insert any entity that should be activating the chunk system in the Player List on the PCG Element object.
 
-<br>
+
 ## Vertice Generation
 ### How to generate the Dungeon Mesh
 ![Vertice Generation](https://media.giphy.com/media/lNnBRzpw4PYefJJCmb/giphy.gif)
